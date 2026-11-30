@@ -3,7 +3,52 @@ guid: f23630bf13f1ec34fa0ca5576bb950c3
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Arvore
+    second: {fileID: 2100000, guid: 99dc9edc9a1991642995ba2f9cc4ef3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cipo
+    second: {fileID: 2100000, guid: 836e40872b7e19a4c84a45403486b41d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Corda
+    second: {fileID: 2100000, guid: 86487190f78d23b4eae44851f8df650a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Grama
+    second: {fileID: 2100000, guid: 836e40872b7e19a4c84a45403486b41d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Madeira
+    second: {fileID: 2100000, guid: 3b9eefddf19b03a4e823d991789eb326, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Muro
+    second: {fileID: 2100000, guid: a5d4db0ee04d96649b1908b5c05eec8c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_MusgoPendurado
+    second: {fileID: 2100000, guid: c22508a8dcbdcf04caf55757064789dd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Rocha
+    second: {fileID: 2100000, guid: 2945d1aba704c2c498bf5883c49aee76, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Trilha
+    second: {fileID: 2100000, guid: f4242aa6a09ca5042a1005987ef712d5, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
