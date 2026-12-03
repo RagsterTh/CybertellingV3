@@ -265,7 +265,7 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: 3795883ad0d1fcc4686e7ea13c668f19, type: 3}
-  m_Position: {x: -40.39362, y: -28.8872, z: -51.25363}
+  m_Position: {x: -19.768423, y: -28.887197, z: -35.899075}
   m_EulerAngles: {x: 0, y: -61.162, z: 0}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
@@ -783,7 +783,7 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: 439e05a526ab9a540bab627d3e052f48, type: 3}
-  m_Position: {x: -40.39362, y: -28.8872, z: -51.25363}
+  m_Position: {x: -27.192318, y: -28.8872, z: -32.933243}
   m_EulerAngles: {x: 0, y: 0, z: 0}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
@@ -898,7 +898,7 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: 0065c5fe3b3dae442a27a09c44eb405b, type: 3}
-  m_Position: {x: -40.39362, y: -28.8872, z: -51.25363}
+  m_Position: {x: -23.81155, y: -28.887197, z: -33.632133}
   m_EulerAngles: {x: 0, y: -0.028, z: 0}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
@@ -950,7 +950,7 @@ MonoBehaviour:
   m_Name: Recorded (2)
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -4292494162815807487}
-  m_Position: {x: -40.39362, y: -28.887196, z: -51.25363}
+  m_Position: {x: -24.972607, y: -24.596786, z: -30.43393}
   m_EulerAngles: {x: 0, y: 359.972, z: 0}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
@@ -1689,7 +1689,7 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: c560bade9d8b6754199a69e4c52babef, type: 3}
-  m_Position: {x: -40.487625, y: -28.887177, z: -50.915436}
+  m_Position: {x: -25.525826, y: -28.887177, z: -27.747326}
   m_EulerAngles: {x: 0, y: -112.075, z: 0}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
@@ -1950,7 +1950,7 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: 1d09dedd179e4a54689dd3f9a8641dfb, type: 3}
-  m_Position: {x: -0.14034022, y: -9.871193, z: -1.6560856}
+  m_Position: {x: -26.110672, y: -27.638872, z: -28.561256}
   m_EulerAngles: {x: 0, y: 0, z: 0}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
